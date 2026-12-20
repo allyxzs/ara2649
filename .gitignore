@@ -1,0 +1,19 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+# Node (tests only)
+node_modules/
+npm-debug.log*
+# Local tour notes and exports
+*.local.md
+notes/
+exports/
+# Build artifacts
+dist/
+_site/
